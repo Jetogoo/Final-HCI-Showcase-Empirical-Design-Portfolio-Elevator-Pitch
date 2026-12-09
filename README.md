@@ -18,6 +18,16 @@ Final_Presentation_With_Notes.pdf : Contains all slides with speaker notes inclu
 One_Minute_Pitch.mp4 : Is a screen recording of a 1-minute pitch for the prototype.
 
 
+
+
+
+
+
+
+
+
+
+
 Post-Mortem Reflection
 
 1. Looking back across the full semester lifecycle, which HCI research method surprised you the most in how it reshaped your final interface, and why?
