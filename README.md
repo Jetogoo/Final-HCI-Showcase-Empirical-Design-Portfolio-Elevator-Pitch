@@ -10,10 +10,12 @@ Slide Presentation:
 https://docs.google.com/presentation/d/1RD-Zr4uv4T4FaUn17XMlPpP47qz5A4S5XPVQYQYx7Zg/edit?usp=sharing
 
 Folders:
-Phase 1,2,3: Include everything for phases 1,2 and 3 including their individual ReadMe for more detail.
+Phase 1,2,3 : Include everything for phases 1,2 and 3 including their individual ReadMe for more detail.
 
 Files:
 Final_Presentation_With_Notes.pdf : Contains all slides with speaker notes included.
+
+One_Minute_Pitch.mp4 : Is a screen recording of a 1-minute pitch for the prototype.
 
 
 Post-Mortem Reflection
